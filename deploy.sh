@@ -17,7 +17,7 @@ FTP_PORT="21"
 FTP_USER="mars_hezhiwei"
 FTP_PASS="123456"
 REMOTE_DIR="/www/wwwroot/mars.hezhiwei.online"
-LOCAL_DIR="./dist"
+LOCAL_DIR="./frontend/dist"
 
 echo -e "${YELLOW}🚀 开始部署火星项目...${NC}"
 
